@@ -1,0 +1,76 @@
+    1  git --version
+    2  g++ --version
+    3  history
+    4  git config --global user.name "Adam Paszek"
+    5  git config --global user.email "373891591+A748P@users.noreply.github.com"
+    6  git config --global init.defaultBranch main
+    7  git config --global --list
+    8  mkdir zadanie-git
+    9  cd zadanie-git
+   10  git init
+   11  git status
+   12  notepad projekt.cpp
+   13  ls
+   14  ls
+   15  git
+   16  ls
+   17  g++ projekt.cpp -o projekt.exe
+   18  ./projekt.exe
+   19  git status
+   20  git add projekt.cpp
+   21  history
+   22  history > historia.txt
+   23  ls
+   24  cat historia.txt
+   25  git status
+   26  git commit -m "Dodanie pierwszej wersji programu"
+   27  git log --oneline
+   28  history
+   29  history
+   30  git status
+   31  git remote add origin https://github.com/A748P/zadanie-git.git
+   32  git remote -v
+   33  git switch -c obliczenia
+   34  git branch
+   35  notepad projekt.cpp
+   36  g++ projekt.cpp -o projekt.exe
+   37  ./projekt.exe
+   38  ./projekt.exe
+   39  history
+   40  git add projekt.cpp
+   41  git commit -m "Dodanie funkcji czy_pierwsza"
+   42  git log --oneline
+   43  notepad projekt.cpp
+   44  git switch main
+   45  git branch
+   46  git switch -c sprawdzanie
+   47  git branch
+   48  notepad projekt.cpp
+   49  g++ projekt.cpp -o projekt.exe
+   50  ./projekt.exe
+   51  ./projekt.exe
+   52  git add projekt.cpp
+   53  git commit -m "Dodanie sprawdzania dodatniosci"
+   54  git commit -m "Dodanie sprawdzania dodatniosci"
+   55  git log --oneline
+   56  git push --all origin
+   57  git switch obliczenia
+   58  git merge sprawdzanie
+   59  notepad projekt.cpp
+   60  g++ projekt.cpp -o projekt.exe
+   61  ./projekt.exe
+   62  ./projekt.exe
+   63  ./projekt.exe
+   64  ./projekt.exe
+   65  git add projekt.cpp
+   66  git commit -m "Polaczenie galezi i rozwiazanie konfliktu"
+   67  git status
+   68  git switch main
+   69  git merge --ff-only obliczenia
+   70  git log --oneline --graph --all
+   71  history
+   72  history -d 71
+   73  history
+   74  git push --all origin
+   75  git log --oneline --graph --all
+   76  history > historia.txt
