@@ -20,6 +20,12 @@ int main()
     int liczba;
     cin >> liczba;
 
+    if (liczba <= 0)
+    {
+        cout << "Liczba musi byc dodatnia" << endl;
+        return 0;
+    }
+
     if (czy_pierwsza(liczba))
         cout << liczba << " jest liczba pierwsza" << endl;
     else
